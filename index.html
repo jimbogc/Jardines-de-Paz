@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jardines de Paz – Solución con previsión</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Fondo con la nueva URL proporcionada (colores originales) */
+.background {
+  background-image: url('https://cementeriojardinesdelapaz.com/sites/default/files/2023-03/_DSF4839-44.jpg');
+  background-size: cover;
+  background-position: center;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+/* Tarjeta principal */
+.card-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+.card {
+  max-width: 380px;
+  width: 95%;
+  /* Fondo oscuro semitransparente para legibilidad */
+  background: rgba(0, 0, 0, 0.82); 
+  border-radius: 16px;
+  padding: 42px 30px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+.title {
+  font-family: 'Cinzel', serif;
+  color: #d4af37;
+  font-size: 26px;
+  letter-spacing: 4px;
+  margin-bottom: 14px;
+}
+
+.subtitle {
+  font-family: 'Cinzel', serif;
+  color: #d4af37;
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+.message {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #ffffff;
+  margin-bottom: 32px;
+}
+
+.info {
+  font-size: 14px;
+  color: #d1d1d1;
+  margin-bottom: 36px;
+  font-weight: 400;
+}
+
+.btn {
+  display: inline-block;
+  padding: 16px 32px;
+  border-radius: 40px;
+  border: 2px solid #d4af37;
+  color: #d4af37;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  background: transparent;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn:hover {
+  background: #d4af37;
+  color: #000;
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+}
+
+.footer {
+  margin-top: 32px;
+  font-size: 13px;
+  color: #b0b0b0;
+  border-top: 1px solid rgba(212, 175, 55, 0.2);
+  padding-top: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+  <div class="background"></div>
+
+  <div class="card-container">
+    <div class="card">
+
+      <div class="title">Jardines de Paz</div>
+
+      <div class="subtitle">Por quienes ya no están.</div>
+
+      <div class="message">
+        Pensar en estos momentos no es fácil.<br>
+        Cuando la vida sorprende, tener una decisión tomada  
+        evita carreras, angustia y decisiones apresuradas.<br><br>
+        Estamos para acompañarte de forma tranquila y respetuosa.
+      </div>
+
+      <div class="info">
+        Disponibilidad: <strong>2 lotes</strong><br>
+        Información confidencial
+      </div>
+
+      <a class="btn"
+         href="https://wa.me/573227002789?text=Hola%20Jose%20Jimy,%20deseo%20recibir%20información%20sobre%20la%20disponibilidad%20y%20el%20acompañamiento%20en%20Jardines%20de%20Paz.%20Gracias."
+         target="_blank">
+        Solicitar información
+      </a>
+
+      <div class="footer">
+        Acompañamiento y gestión personalizada<br>
+        <strong>Jose Jimy Guluma C.</strong>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
